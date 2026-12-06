@@ -1,0 +1,581 @@
+{
+  "_note": "group: outer 外域 / inner 內域 / central 中州 / sea 四海。stars 為靈氣星級；minRealm 未達則上鎖；entry 為進入所需道具。",
+  "regions": [
+    {
+      "id": "east",
+      "name": "東荒洲",
+      "alias": "青木靈域",
+      "group": "outer",
+      "stars": 1,
+      "recommend": "煉氣～築基",
+      "minRealm": "lianqi",
+      "entry": null,
+      "specialty": [
+        "凝氣草",
+        "百年靈芝",
+        "朱果",
+        "玄鐵",
+        "硃砂"
+      ],
+      "factions": [
+        "青雲劍派",
+        "百草谷"
+      ],
+      "places": [
+        "青雲劍派山門",
+        "青霧山谷",
+        "百草谷",
+        "雲來鎮（傳送陣）"
+      ],
+      "role": "開局區域：創角、新手引導、主線第一卷",
+      "secretRealms": [
+        {
+          "id": "qingwu",
+          "name": "青霧山谷",
+          "recommend": "煉氣後期",
+          "dailyRuns": 0,
+          "floors": 10,
+          "monsters": [
+            {
+              "name": "青皮山豬",
+              "realm": "lianqi",
+              "layer": 1,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "灰背野狼",
+              "realm": "lianqi",
+              "layer": 2,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "鐵爪猿",
+              "realm": "lianqi",
+              "layer": 3,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "毒刺蜂群",
+              "realm": "lianqi",
+              "layer": 4,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "岩甲蜥",
+              "realm": "lianqi",
+              "layer": 5,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "青鱗蟒",
+              "realm": "lianqi",
+              "layer": 6,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "赤焰妖狼",
+              "realm": "lianqi",
+              "layer": 7,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "赤焰妖狼",
+              "realm": "lianqi",
+              "layer": 8,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "霧隱豹",
+              "realm": "lianqi",
+              "layer": 9,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "青霧蛟（首領）",
+              "realm": "lianqi",
+              "layer": 9,
+              "mult": 1.6,
+              "icon": "pets"
+            }
+          ],
+          "drops": [
+            {
+              "item": "lingcao",
+              "chance": 0.8,
+              "min": 1,
+              "max": 3
+            },
+            {
+              "item": "yao_dan_1",
+              "chance": 0.15,
+              "min": 1,
+              "max": 1
+            },
+            {
+              "item": "huiling_dan",
+              "chance": 0.2,
+              "min": 1,
+              "max": 1
+            },
+            {
+              "item": "huo_fu",
+              "chance": 0.15,
+              "min": 1,
+              "max": 2
+            },
+            {
+              "item": "zhuji_dan",
+              "chance": 0.04,
+              "min": 1,
+              "max": 1,
+              "minFloor": 7
+            }
+          ],
+          "firstClear": {
+            "10": {
+              "zhuji_dan": 1,
+              "humai_dan": 1
+            }
+          },
+          "stonesPerFloor": 40,
+          "expPerFloor": 120
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "南疆十萬大山",
+      "alias": "萬毒妖域",
+      "group": "outer",
+      "stars": 2,
+      "recommend": "築基",
+      "minRealm": "zhuji",
+      "entry": "bizhang_dan",
+      "specialty": [
+        "妖丹",
+        "火靈芝",
+        "龍血藤",
+        "紫靈花",
+        "九尾草",
+        "靈獸蛋"
+      ],
+      "factions": [
+        "南疆巫神教",
+        "萬妖山脈",
+        "御獸宗"
+      ],
+      "places": [
+        "萬妖古林",
+        "巫神祭壇",
+        "御獸宗（傳送陣）"
+      ],
+      "role": "捕捉靈寵、煉丹輔材、妖獸秘境",
+      "secretRealms": [
+        {
+          "id": "wanyao",
+          "name": "萬妖古林",
+          "recommend": "築基中期",
+          "dailyRuns": 3,
+          "floors": 10,
+          "monsters": [
+            {
+              "name": "花斑毒蛛",
+              "realm": "zhuji",
+              "layer": 1,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "九尾狐妖",
+              "realm": "zhuji",
+              "layer": 2,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "鐵背熊妖",
+              "realm": "zhuji",
+              "layer": 3,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "血藤妖",
+              "realm": "zhuji",
+              "layer": 4,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "紫鱗蟒",
+              "realm": "zhuji",
+              "layer": 5,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "金翅鵬",
+              "realm": "zhuji",
+              "layer": 6,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "萬毒蟾",
+              "realm": "zhuji",
+              "layer": 7,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "赤眼猿王",
+              "realm": "zhuji",
+              "layer": 8,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "妖將・黑風",
+              "realm": "zhuji",
+              "layer": 9,
+              "mult": 1.0,
+              "icon": "pets"
+            },
+            {
+              "name": "萬妖古樹（首領）",
+              "realm": "zhuji",
+              "layer": 9,
+              "mult": 1.6,
+              "icon": "pets"
+            }
+          ],
+          "drops": [
+            {
+              "item": "yao_dan_1",
+              "chance": 0.5,
+              "min": 1,
+              "max": 2
+            },
+            {
+              "item": "ziling_hua",
+              "chance": 0.3,
+              "min": 1,
+              "max": 2
+            },
+            {
+              "item": "lingshou_dan",
+              "chance": 0.03,
+              "min": 1,
+              "max": 1
+            },
+            {
+              "item": "jiangchen_dan",
+              "chance": 0.03,
+              "min": 1,
+              "max": 1,
+              "minFloor": 7
+            }
+          ],
+          "firstClear": {
+            "10": {
+              "jiangchen_dan": 1
+            }
+          },
+          "stonesPerFloor": 200,
+          "expPerFloor": 1500
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "西漠佛土",
+      "alias": "大日沙海",
+      "group": "outer",
+      "stars": 2,
+      "recommend": "築基後期～結丹",
+      "minRealm": "jiedan",
+      "entry": null,
+      "specialty": [
+        "太陽精金",
+        "地心火髓",
+        "金剛沙",
+        "煉器圖紙"
+      ],
+      "factions": [
+        "大雷音寺",
+        "沙海商盟",
+        "尋寶散修聯盟"
+      ],
+      "places": [
+        "大雷音寺",
+        "古宗遺址",
+        "月牙綠洲（傳送陣）"
+      ],
+      "role": "奇遇高發區、組隊副本「古宗遺址」",
+      "secretRealms": []
+    },
+    {
+      "id": "north",
+      "name": "北冥冰原",
+      "alias": "玄冥雪域",
+      "group": "outer",
+      "stars": 3,
+      "recommend": "結丹",
+      "minRealm": "jiedan",
+      "entry": "nuanyang_dan",
+      "specialty": [
+        "萬年寒玉",
+        "冰魄精金",
+        "極光石",
+        "天山雪蓮"
+      ],
+      "factions": [
+        "北冥宮",
+        "冰魄仙宗",
+        "太古冰龍一族"
+      ],
+      "places": [
+        "北冥宮",
+        "冰封峽谷",
+        "極光城（傳送陣）"
+      ],
+      "role": "洞府陣法升級材料",
+      "secretRealms": []
+    },
+    {
+      "id": "fire",
+      "name": "離火赤州",
+      "alias": "熔岩煉獄",
+      "group": "outer",
+      "stars": 3,
+      "recommend": "結丹",
+      "minRealm": "jiedan",
+      "entry": null,
+      "specialty": [
+        "地心真火",
+        "炎陽石",
+        "赤銅精",
+        "隕鐵"
+      ],
+      "factions": [
+        "天工閣",
+        "赤炎魔宗"
+      ],
+      "places": [
+        "天工閣",
+        "黑曜石平原",
+        "熔岩城（傳送陣）"
+      ],
+      "role": "煉器房核心區",
+      "secretRealms": []
+    },
+    {
+      "id": "nether",
+      "name": "九幽裂谷",
+      "alias": "陰煞鬼州",
+      "group": "outer",
+      "stars": 4,
+      "recommend": "元嬰",
+      "minRealm": "yuanying",
+      "entry": null,
+      "specialty": [
+        "養魂木",
+        "九幽寒鐵",
+        "陰魂晶",
+        "彼岸花"
+      ],
+      "factions": [
+        "黃泉魔宗",
+        "白骨觀",
+        "鬼王殿"
+      ],
+      "places": [
+        "鬼門關裂隙",
+        "白骨觀",
+        "忘川河口"
+      ],
+      "role": "冥界入口；養魂木壓制心魔",
+      "secretRealms": []
+    },
+    {
+      "id": "lake",
+      "name": "滄瀾水澤",
+      "alias": "千島靈湖",
+      "group": "inner",
+      "stars": 4,
+      "recommend": "結丹後期～元嬰",
+      "minRealm": "yuanying",
+      "entry": null,
+      "specialty": [
+        "千年靈米",
+        "碧水蓮子",
+        "鮫人淚",
+        "靈脈泉眼"
+      ],
+      "factions": [
+        "碧波仙府",
+        "龍宮分支",
+        "萬寶商會"
+      ],
+      "places": [
+        "萬寶商會總部",
+        "水晶宮",
+        "千島碼頭（傳送陣）"
+      ],
+      "role": "坊市・拍賣行據點",
+      "secretRealms": []
+    },
+    {
+      "id": "kunlun",
+      "name": "崑崙仙山",
+      "alias": "太古祖脈",
+      "group": "inner",
+      "stars": 4,
+      "recommend": "元嬰後期～化神",
+      "minRealm": "yuanying",
+      "entry": null,
+      "specialty": [
+        "悟道茶葉",
+        "混沌石",
+        "上古神獸血脈"
+      ],
+      "factions": [
+        "崑崙虛",
+        "守護神獸"
+      ],
+      "places": [
+        "不周山",
+        "大道碑林"
+      ],
+      "role": "化神突破聖地；大道碑林突破成功率 +10%",
+      "secretRealms": []
+    },
+    {
+      "id": "central",
+      "name": "中天聖洲",
+      "alias": "神州帝域",
+      "group": "central",
+      "stars": 5,
+      "recommend": "化神以上",
+      "minRealm": "huashen",
+      "entry": "tongxing_ling",
+      "specialty": [
+        "九轉金丹材料",
+        "渡劫仙器圖紙",
+        "極品靈石"
+      ],
+      "factions": [
+        "太初聖地",
+        "大周修真皇朝",
+        "天機閣",
+        "荒古世家"
+      ],
+      "places": [
+        "天空仙城",
+        "大周皇朝都城",
+        "九重天劫台",
+        "建木主幹"
+      ],
+      "role": "大後期舞台；仙道大會、渡劫飛升",
+      "secretRealms": []
+    },
+    {
+      "id": "starsea",
+      "name": "無盡星海",
+      "alias": null,
+      "group": "sea",
+      "stars": 3,
+      "recommend": "結丹以上",
+      "minRealm": "jiedan",
+      "entry": null,
+      "specialty": [
+        "星辰之力"
+      ],
+      "factions": [
+        "龍宮本宮"
+      ],
+      "places": [
+        "海外仙島"
+      ],
+      "role": "仙盟盟戰據點",
+      "secretRealms": []
+    },
+    {
+      "id": "guixu",
+      "name": "歸墟死海",
+      "alias": null,
+      "group": "sea",
+      "stars": 4,
+      "recommend": "元嬰以上",
+      "minRealm": "yuanying",
+      "entry": null,
+      "specialty": [
+        "時光砂"
+      ],
+      "factions": [],
+      "places": [
+        "歸墟之眼",
+        "太古仙宮"
+      ],
+      "role": "每 50 年歸墟之眼平息；通往歸墟時間裂隙",
+      "secretRealms": []
+    },
+    {
+      "id": "burning",
+      "name": "焚天熔海",
+      "alias": null,
+      "group": "sea",
+      "stars": 3,
+      "recommend": "結丹以上",
+      "minRealm": "jiedan",
+      "entry": null,
+      "specialty": [
+        "火龍木",
+        "赤焰鯨"
+      ],
+      "factions": [],
+      "places": [
+        "燃燒浮石群"
+      ],
+      "role": "捕捉火系海獸、靈舟材料",
+      "secretRealms": []
+    },
+    {
+      "id": "abyss",
+      "name": "天塹靈淵",
+      "alias": null,
+      "group": "sea",
+      "stars": 5,
+      "recommend": "化神",
+      "minRealm": "huashen",
+      "entry": null,
+      "specialty": [],
+      "factions": [],
+      "places": [
+        "九天罡風帶"
+      ],
+      "role": "進度關卡：化神、玄階上品靈舟或通行仙令",
+      "secretRealms": []
+    }
+  ],
+  "tideOrder": [
+    "east",
+    "south",
+    "west",
+    "north",
+    "fire",
+    "nether",
+    "lake",
+    "kunlun",
+    "central"
+  ]
+}

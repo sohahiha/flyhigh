@@ -1,0 +1,466 @@
+{
+  "_note": "凡界九境，每境九層：一至三層初期、四至六層中期、七至九層後期。layerExp 為每層所需修為；baseRate 為閉關時每息（每秒）基礎修為；lifespan 為壽元上限（年）；power 為戰力基準。",
+  "stages": [
+    {
+      "name": "初期",
+      "from": 1,
+      "to": 3
+    },
+    {
+      "name": "中期",
+      "from": 4,
+      "to": 6
+    },
+    {
+      "name": "後期",
+      "from": 7,
+      "to": 9
+    }
+  ],
+  "minorBreak": {
+    "withinStage": 0.85,
+    "crossStage": 0.6,
+    "failExpLoss": 0.1,
+    "failHeartDemon": 5
+  },
+  "majorFail": {
+    "expLoss": 0.1,
+    "heartDemon": 15
+  },
+  "realms": [
+    {
+      "id": "lianqi",
+      "name": "煉氣",
+      "lifespan": 120,
+      "baseRate": 5,
+      "layerExp": [
+        400,
+        470,
+        560,
+        660,
+        780,
+        920,
+        1080,
+        1270,
+        1500
+      ],
+      "power": 1.0,
+      "stoneBase": 10,
+      "abilities": [
+        "引氣入體",
+        "施展基礎法術",
+        "使用符籙"
+      ],
+      "regions": [
+        "east"
+      ],
+      "body": "煉皮",
+      "buddha": "入定",
+      "ghost": "遊魂",
+      "demon": "開靈",
+      "majorBreak": {
+        "to": "zhuji",
+        "unlocks": [
+          "可御劍飛行",
+          "可前往南疆"
+        ],
+        "items": {
+          "zhuji_dan": 1
+        },
+        "stones": 200,
+        "baseChance": 0.5,
+        "trial": "none",
+        "desc": "服用築基丹，打通周身經脈"
+      }
+    },
+    {
+      "id": "zhuji",
+      "name": "築基",
+      "lifespan": 250,
+      "baseRate": 12,
+      "layerExp": [
+        6000,
+        6900,
+        7930,
+        9130,
+        10490,
+        12070,
+        13880,
+        15960,
+        18350
+      ],
+      "power": 4.0,
+      "stoneBase": 50,
+      "abilities": [
+        "御劍飛行",
+        "辟穀",
+        "五層後可收徒"
+      ],
+      "regions": [
+        "east",
+        "south"
+      ],
+      "body": "煉肉",
+      "buddha": "明心",
+      "ghost": "陰靈",
+      "demon": "啟智",
+      "majorBreak": {
+        "to": "jiedan",
+        "unlocks": [
+          "可溫養本命法寶",
+          "可前往西漠、北冥、離火赤州"
+        ],
+        "items": {
+          "jiangchen_dan": 1
+        },
+        "stones": 2000,
+        "baseChance": 0.4,
+        "trial": "thunder",
+        "desc": "凝液成丹（降塵丹）；渡雷劫"
+      }
+    },
+    {
+      "id": "jiedan",
+      "name": "結丹",
+      "lifespan": 500,
+      "baseRate": 30,
+      "layerExp": [
+        40000,
+        46000,
+        52900,
+        60830,
+        69960,
+        80450,
+        92520,
+        106400,
+        122360
+      ],
+      "power": 15.0,
+      "stoneBase": 200,
+      "abilities": [
+        "金丹成形",
+        "溫養本命法寶"
+      ],
+      "regions": [
+        "west",
+        "north",
+        "fire"
+      ],
+      "body": "煉筋",
+      "buddha": "見性",
+      "ghost": "厲鬼",
+      "demon": "凝丹",
+      "majorBreak": {
+        "to": "yuanying",
+        "unlocks": [
+          "可元神出竅入冥界",
+          "可前往滄瀾水澤、九幽裂谷"
+        ],
+        "items": {},
+        "stones": 10000,
+        "baseChance": 0.35,
+        "trial": "heartDemon",
+        "desc": "碎丹成嬰；必過心魔劫"
+      }
+    },
+    {
+      "id": "yuanying",
+      "name": "元嬰",
+      "lifespan": 1000,
+      "baseRate": 75,
+      "layerExp": [
+        250000,
+        287500,
+        330620,
+        380220,
+        437250,
+        502840,
+        578270,
+        665000,
+        764760
+      ],
+      "power": 50.0,
+      "stoneBase": 800,
+      "abilities": [
+        "元嬰出竅",
+        "肉身被毀可奪舍重修",
+        "可元神出竅入冥界"
+      ],
+      "regions": [
+        "lake",
+        "nether",
+        "underworld_shallow"
+      ],
+      "body": "煉骨",
+      "buddha": "舍利",
+      "ghost": "鬼將",
+      "demon": "化形",
+      "majorBreak": {
+        "to": "huashen",
+        "unlocks": [
+          "可渡天塹靈淵",
+          "可前往崑崙仙山、中天聖洲"
+        ],
+        "items": {
+          "yanghun_mu": 1
+        },
+        "stones": 50000,
+        "baseChance": 0.3,
+        "trial": "soul",
+        "desc": "以養魂木凝練元神；崑崙大道碑林悟道"
+      }
+    },
+    {
+      "id": "huashen",
+      "name": "化神",
+      "lifespan": 2000,
+      "baseRate": 180,
+      "layerExp": [
+        1500000,
+        1725000,
+        1983750,
+        2281310,
+        2623510,
+        3017040,
+        3469590,
+        3990030,
+        4588530
+      ],
+      "power": 160.0,
+      "stoneBase": 3000,
+      "abilities": [
+        "神識覆蓋千里",
+        "感悟天地法則",
+        "可渡天塹靈淵"
+      ],
+      "regions": [
+        "kunlun",
+        "central"
+      ],
+      "body": "煉髓",
+      "buddha": "金剛",
+      "ghost": "鬼帥",
+      "demon": "妖將",
+      "majorBreak": {
+        "to": "lianxu",
+        "unlocks": [
+          "可入空間夾縫"
+        ],
+        "items": {},
+        "stones": 200000,
+        "baseChance": 0.25,
+        "trial": "law",
+        "desc": "領悟空間之力"
+      }
+    },
+    {
+      "id": "lianxu",
+      "name": "煉虛",
+      "lifespan": 4000,
+      "baseRate": 450,
+      "layerExp": [
+        9000000,
+        10350000,
+        11902500,
+        13687870,
+        15741060,
+        18102210,
+        20817550,
+        23940180,
+        27531210
+      ],
+      "power": 500.0,
+      "stoneBase": 10000,
+      "abilities": [
+        "撕裂空間",
+        "短距挪移",
+        "可入空間夾縫"
+      ],
+      "regions": [
+        "central",
+        "rift"
+      ],
+      "body": "煉臟",
+      "buddha": "羅漢",
+      "ghost": "鬼王",
+      "demon": "妖王",
+      "majorBreak": {
+        "to": "heti",
+        "unlocks": [
+          "法相天地"
+        ],
+        "items": {},
+        "stones": 800000,
+        "baseChance": 0.22,
+        "trial": "law",
+        "desc": "元神與肉身合而為一"
+      }
+    },
+    {
+      "id": "heti",
+      "name": "合體",
+      "lifespan": 8000,
+      "baseRate": 1100,
+      "layerExp": [
+        55000000,
+        63250000,
+        72737500,
+        83648120,
+        96195340,
+        110624650,
+        127218340,
+        146301090,
+        168246260
+      ],
+      "power": 1500.0,
+      "stoneBase": 40000,
+      "abilities": [
+        "法相天地"
+      ],
+      "regions": [
+        "central",
+        "rift"
+      ],
+      "body": "金身",
+      "buddha": "尊者",
+      "ghost": "鬼皇",
+      "demon": "妖皇",
+      "majorBreak": {
+        "to": "dacheng",
+        "unlocks": [
+          "半步仙人"
+        ],
+        "items": {},
+        "stones": 3000000,
+        "baseChance": 0.2,
+        "trial": "law",
+        "desc": "完整掌握一道法則"
+      }
+    },
+    {
+      "id": "dacheng",
+      "name": "大乘",
+      "lifespan": 15000,
+      "baseRate": 2700,
+      "layerExp": [
+        330000000,
+        379500000,
+        436425000,
+        501888750,
+        577172060,
+        663747870,
+        763310050,
+        877806560,
+        1009477540
+      ],
+      "power": 4500.0,
+      "stoneBase": 150000,
+      "abilities": [
+        "言出法隨",
+        "半步仙人"
+      ],
+      "regions": [
+        "central"
+      ],
+      "body": "不滅體",
+      "buddha": "菩薩",
+      "ghost": "鬼帝",
+      "demon": "妖聖",
+      "majorBreak": {
+        "to": "dujie",
+        "unlocks": [
+          "可引動九重天劫"
+        ],
+        "items": {},
+        "stones": 10000000,
+        "baseChance": 0.15,
+        "trial": "ascend",
+        "desc": "前往九重天劫台，或攀登建木"
+      }
+    },
+    {
+      "id": "dujie",
+      "name": "渡劫",
+      "lifespan": null,
+      "baseRate": 6500,
+      "layerExp": [
+        2000000000,
+        2300000000,
+        2645000000,
+        3041750000,
+        3498012500,
+        4022714370,
+        4626121530,
+        5320039760,
+        6118045730
+      ],
+      "power": 13000.0,
+      "stoneBase": 500000,
+      "abilities": [
+        "引動九重天劫"
+      ],
+      "regions": [
+        "central"
+      ],
+      "body": "聖體",
+      "buddha": "佛陀",
+      "ghost": "鬼仙",
+      "demon": "妖神",
+      "majorBreak": {
+        "to": null,
+        "unlocks": [
+          "飛升天界"
+        ],
+        "items": {},
+        "stones": 0,
+        "baseChance": 0.3,
+        "trial": "ascend",
+        "desc": "渡過九重天劫即飛升天界"
+      }
+    }
+  ],
+  "immortal": [
+    {
+      "id": "zhenxian",
+      "name": "真仙",
+      "ability": "重塑仙軀，靈力轉為仙元",
+      "gate": "在仙庭立足（封神榜取得仙籍）"
+    },
+    {
+      "id": "xuanxian",
+      "name": "玄仙",
+      "ability": "體內開闢小天地",
+      "gate": "天人五衰"
+    },
+    {
+      "id": "jinxian",
+      "name": "金仙",
+      "ability": "不朽金身，法則初成",
+      "gate": "天人五衰"
+    },
+    {
+      "id": "taiyi",
+      "name": "太乙金仙",
+      "ability": "同時掌握多道法則",
+      "gate": "取得墮仙魔淵的法則本源"
+    },
+    {
+      "id": "daluo",
+      "name": "大羅金仙",
+      "ability": "跳出三界、不入輪迴",
+      "gate": "參悟大道本源、抵禦混沌雷劫"
+    },
+    {
+      "id": "daozu",
+      "name": "道祖",
+      "ability": "合道，開天闢地",
+      "gate": null
+    }
+  ],
+  "immortalStages": [
+    "初期",
+    "中期",
+    "後期",
+    "圓滿"
+  ]
+}

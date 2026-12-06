@@ -1,0 +1,51 @@
+{
+  "_note": "現實 1 天 = 世界曆 2 年。periodDays 為現實週期，durationDays 為開放天數（0 表示瞬時／輪替）。epoch 為世界曆起點（UTC）。",
+  "epoch": "2026-01-01T00:00:00Z",
+  "epochYear": 3200,
+  "yearsPerDay": 2,
+  "events": [
+    {
+      "id": "tide",
+      "name": "靈氣潮汐",
+      "periodDays": 5,
+      "durationDays": 5,
+      "desc": "每 10 年輪到一州，靈氣暫升 2 星：修煉 +10%、靈草生長加倍",
+      "rotate": "tideOrder"
+    },
+    {
+      "id": "battlefield",
+      "name": "太古戰場",
+      "periodDays": 15,
+      "durationDays": 2,
+      "desc": "上古仙魔大戰碎片，刷戰功換上古神通"
+    },
+    {
+      "id": "guixu_eye",
+      "name": "歸墟之眼平息",
+      "periodDays": 25,
+      "durationDays": 2,
+      "desc": "歸墟太古仙宮（組隊）、歸墟時間裂隙開放"
+    },
+    {
+      "id": "wanjiexu",
+      "name": "諸天萬界墟",
+      "periodDays": 30,
+      "durationDays": 1.5,
+      "desc": "三界黑市與跨界奇遇"
+    },
+    {
+      "id": "daohui",
+      "name": "仙道大會",
+      "periodDays": 50,
+      "durationDays": 3,
+      "desc": "天驕榜、論劍台最高層級；一屆 = 一個戰令賽季"
+    },
+    {
+      "id": "liangjie",
+      "name": "量劫",
+      "periodDays": 250,
+      "durationDays": 7,
+      "desc": "天外魔域入侵，三界抗魔聯盟"
+    }
+  ]
+}

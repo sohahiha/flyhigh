@@ -1,0 +1,34 @@
+{
+  "_note": "靈寵以妖修九境進化，對應主境界戰力。",
+  "stages": [
+    "開靈",
+    "啟智",
+    "凝丹",
+    "化形",
+    "妖將",
+    "妖王",
+    "妖皇",
+    "妖聖",
+    "妖神"
+  ],
+  "pets": [
+    {
+      "id": "xiaobai",
+      "name": "小白",
+      "species": "雪靈狐",
+      "origin": "south",
+      "element": "water",
+      "skill": "冰魄爪",
+      "desc": "靈獸蛋孵化"
+    },
+    {
+      "id": "chiyan",
+      "name": "赤焰",
+      "species": "赤焰妖狼",
+      "origin": "east",
+      "element": "fire",
+      "skill": "焰噬",
+      "desc": "青霧山谷收服"
+    }
+  ]
+}

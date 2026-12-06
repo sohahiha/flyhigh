@@ -1,0 +1,100 @@
+{
+  "_note": "category: heart 心法 / martial 武技 / movement 身法 / body 煉體 / secret 秘術。",
+  "skills": [
+    {
+      "id": "qingyun_tuna",
+      "name": "青雲吐納訣",
+      "category": "heart",
+      "grade": "黃階下品",
+      "element": "wood",
+      "maxLevel": 9,
+      "effect": {
+        "cultivate": 0.05
+      },
+      "source": "青雲劍派入門",
+      "desc": "外門弟子入門心法"
+    },
+    {
+      "id": "changchun",
+      "name": "長春功",
+      "category": "heart",
+      "grade": "地階下品",
+      "element": "wood",
+      "maxLevel": 9,
+      "effect": {
+        "cultivate": 0.25,
+        "woodSpell": 0.15
+      },
+      "source": "青雲劍派藏經閣",
+      "desc": "木屬性心法"
+    },
+    {
+      "id": "yujian_zhan",
+      "name": "御劍斬",
+      "category": "martial",
+      "grade": "黃階上品",
+      "element": "metal",
+      "maxLevel": 9,
+      "effect": {
+        "damage": 1.0,
+        "mp": 50
+      },
+      "source": "青雲劍派",
+      "desc": "基礎劍訣"
+    },
+    {
+      "id": "jianqi",
+      "name": "青雲劍氣",
+      "category": "martial",
+      "grade": "玄階下品",
+      "element": "metal",
+      "maxLevel": 9,
+      "effect": {
+        "damage": 1.6,
+        "mp": 150
+      },
+      "source": "青雲劍派",
+      "desc": "凝劍氣傷敵"
+    },
+    {
+      "id": "liuyun_bu",
+      "name": "流雲步",
+      "category": "movement",
+      "grade": "黃階上品",
+      "element": "wind",
+      "maxLevel": 9,
+      "effect": {
+        "dodge": 0.05
+      },
+      "source": "青雲劍派",
+      "desc": "身法"
+    },
+    {
+      "id": "tiepi",
+      "name": "鐵皮功",
+      "category": "body",
+      "grade": "黃階下品",
+      "element": "earth",
+      "maxLevel": 9,
+      "effect": {
+        "hp": 0.05
+      },
+      "source": "南疆",
+      "desc": "體修入門：煉皮"
+    },
+    {
+      "id": "jiuyou_mo",
+      "name": "九幽噬魂訣",
+      "category": "secret",
+      "grade": "地階上品",
+      "element": "yin",
+      "maxLevel": 9,
+      "effect": {
+        "cultivate": 0.4,
+        "heartDemonRate": 2.0
+      },
+      "source": "九幽裂谷",
+      "desc": "魔道功法：修煉快，心魔累積亦快"
+    }
+  ]
+}

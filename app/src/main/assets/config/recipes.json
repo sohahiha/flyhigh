@@ -1,0 +1,121 @@
+{
+  "_note": "bestHeat 為最佳火候（0~100）；heatWindow 越窄越難。minutes 為煉製時間（現實分鐘）。",
+  "pills": [
+    {
+      "id": "r_zhuji",
+      "output": "zhuji_dan",
+      "inputs": {
+        "lingzhi_100": 2,
+        "ningqi_cao": 5,
+        "yao_dan_1": 1
+      },
+      "bestHeat": 60,
+      "heatWindow": 12,
+      "minutes": 30,
+      "baseChance": 0.5
+    },
+    {
+      "id": "r_huiling",
+      "output": "huiling_dan",
+      "inputs": {
+        "lingcao": 3
+      },
+      "bestHeat": 40,
+      "heatWindow": 25,
+      "minutes": 5,
+      "baseChance": 0.85
+    },
+    {
+      "id": "r_xisui",
+      "output": "xisui_dan",
+      "inputs": {
+        "zhuguo": 2,
+        "ziling_hua": 2
+      },
+      "bestHeat": 70,
+      "heatWindow": 8,
+      "minutes": 120,
+      "baseChance": 0.3
+    },
+    {
+      "id": "r_humai",
+      "output": "humai_dan",
+      "inputs": {
+        "lingcao": 5,
+        "ningqi_cao": 2
+      },
+      "bestHeat": 50,
+      "heatWindow": 18,
+      "minutes": 15,
+      "baseChance": 0.7
+    },
+    {
+      "id": "r_jiangchen",
+      "output": "jiangchen_dan",
+      "inputs": {
+        "huo_lingzhi": 2,
+        "yao_dan_1": 3,
+        "longxue_teng": 1
+      },
+      "bestHeat": 75,
+      "heatWindow": 8,
+      "minutes": 180,
+      "baseChance": 0.35
+    },
+    {
+      "id": "r_bizhang",
+      "output": "bizhang_dan",
+      "inputs": {
+        "jiuwei_cao": 1,
+        "lingcao": 4
+      },
+      "bestHeat": 45,
+      "heatWindow": 20,
+      "minutes": 20,
+      "baseChance": 0.75
+    },
+    {
+      "id": "r_nuanyang",
+      "output": "nuanyang_dan",
+      "inputs": {
+        "yanyang_shi": 1,
+        "huo_lingzhi": 1
+      },
+      "bestHeat": 80,
+      "heatWindow": 10,
+      "minutes": 60,
+      "baseChance": 0.5
+    }
+  ],
+  "forge": [
+    {
+      "id": "f_qingfeng",
+      "output": "qingfeng_jian",
+      "inputs": {
+        "xuantie": 5
+      },
+      "minutes": 60,
+      "source": "west"
+    }
+  ],
+  "talisman": [
+    {
+      "id": "t_huo",
+      "output": "huo_fu",
+      "inputs": {
+        "fuzhi": 1,
+        "zhusha": 1
+      },
+      "ink": "zhusha"
+    },
+    {
+      "id": "t_jingang",
+      "output": "jingang_fu",
+      "inputs": {
+        "fuzhi": 1,
+        "zhusha": 2
+      },
+      "ink": "zhusha"
+    }
+  ]
+}

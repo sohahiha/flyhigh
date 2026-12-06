@@ -1,0 +1,468 @@
+{
+  "_note": "type: pill 丹藥 / treasure 法寶 / material 材料 / talisman 符籙。origin 為產地（regions.json 的 id）。",
+  "items": [
+    {
+      "id": "zhuji_dan",
+      "name": "築基丹",
+      "type": "pill",
+      "grade": "一品",
+      "desc": "煉氣圓滿突破築基必備",
+      "price": 1500,
+      "icon": "medication",
+      "effect": {
+        "breakthroughItem": "lianqi"
+      }
+    },
+    {
+      "id": "huiling_dan",
+      "name": "回靈丹",
+      "type": "pill",
+      "grade": "一品",
+      "desc": "戰鬥中回復 30% 靈力",
+      "price": 60,
+      "icon": "water_drop",
+      "effect": {
+        "restoreMp": 0.3
+      }
+    },
+    {
+      "id": "xisui_dan",
+      "name": "洗髓丹",
+      "type": "pill",
+      "grade": "二品",
+      "desc": "洗滌經脈，靈根資質提升一階",
+      "price": 5000,
+      "icon": "science",
+      "effect": {
+        "rootUpgrade": 1
+      }
+    },
+    {
+      "id": "humai_dan",
+      "name": "護脈丹",
+      "type": "pill",
+      "grade": "一品",
+      "desc": "突破時服用，成功率 +15%",
+      "price": 300,
+      "icon": "healing",
+      "effect": {
+        "breakthroughBonus": 0.15
+      }
+    },
+    {
+      "id": "wudao_dan",
+      "name": "悟道丹",
+      "type": "pill",
+      "grade": "二品",
+      "desc": "一個時辰（現實 1 小時）內修煉速度 +15%",
+      "price": 800,
+      "icon": "psychiatry",
+      "effect": {
+        "cultivateBuff": 0.15,
+        "buffSeconds": 3600
+      }
+    },
+    {
+      "id": "qingxin_dan",
+      "name": "清心丹",
+      "type": "pill",
+      "grade": "一品",
+      "desc": "心魔 -30，可在心魔劫中必定鎮壓",
+      "price": 400,
+      "icon": "spa",
+      "effect": {
+        "heartDemon": -30
+      }
+    },
+    {
+      "id": "jiangchen_dan",
+      "name": "降塵丹",
+      "type": "pill",
+      "grade": "二品",
+      "desc": "築基圓滿突破結丹必備",
+      "price": 12000,
+      "icon": "medication",
+      "effect": {
+        "breakthroughItem": "zhuji"
+      }
+    },
+    {
+      "id": "bizhang_dan",
+      "name": "避瘴丹",
+      "type": "pill",
+      "grade": "一品",
+      "desc": "服用後可進入南疆十萬大山",
+      "price": 500,
+      "icon": "masks",
+      "effect": {
+        "regionPass": "south"
+      }
+    },
+    {
+      "id": "nuanyang_dan",
+      "name": "暖陽丹",
+      "type": "pill",
+      "grade": "二品",
+      "desc": "服用後可進入北冥冰原，抵禦扣血與靈力凍結",
+      "price": 2000,
+      "icon": "sunny",
+      "effect": {
+        "regionPass": "north"
+      }
+    },
+    {
+      "id": "xumi_stone",
+      "name": "須彌芥子石",
+      "type": "material",
+      "grade": "三品",
+      "desc": "開啟小須彌幻境閉關（外界一日、洞中十日）",
+      "price": 20000,
+      "icon": "diamond"
+    },
+    {
+      "id": "qingfeng_jian",
+      "name": "青鋒劍",
+      "type": "treasure",
+      "grade": "上品",
+      "desc": "法器 · 攻擊 +20%",
+      "price": 2000,
+      "icon": "swords",
+      "effect": {
+        "atk": 0.2
+      }
+    },
+    {
+      "id": "jingang_fu",
+      "name": "金剛符",
+      "type": "talisman",
+      "grade": "一品",
+      "desc": "抵擋一次重擊",
+      "price": 120,
+      "icon": "shield",
+      "effect": {
+        "shield": 0.6
+      }
+    },
+    {
+      "id": "huo_fu",
+      "name": "火符",
+      "type": "talisman",
+      "grade": "一品",
+      "desc": "戰鬥中造成無視防禦的火焰傷害",
+      "price": 80,
+      "icon": "local_fire_department",
+      "effect": {
+        "fireDamage": 2.2
+      }
+    },
+    {
+      "id": "yao_dan_1",
+      "name": "一階妖丹",
+      "type": "material",
+      "grade": "一品",
+      "desc": "妖獸凝聚的內丹，煉丹主材",
+      "price": 150,
+      "icon": "brightness_7",
+      "origin": "south"
+    },
+    {
+      "id": "lingcao",
+      "name": "靈草",
+      "type": "material",
+      "grade": "凡品",
+      "desc": "尋常靈草，煉丹輔材",
+      "price": 10,
+      "icon": "grass",
+      "origin": "east"
+    },
+    {
+      "id": "yanghun_mu",
+      "name": "養魂木",
+      "type": "material",
+      "grade": "四品",
+      "desc": "凝練元神、壓制心魔（元嬰以上）",
+      "price": 80000,
+      "icon": "forest",
+      "origin": "nether"
+    },
+    {
+      "id": "lingzhi_100",
+      "name": "百年靈芝",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "zhuguo",
+      "name": "朱果",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "ningqi_cao",
+      "name": "凝氣草",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "xuantie",
+      "name": "玄鐵",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "zhusha",
+      "name": "硃砂",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "fuzhi",
+      "name": "符紙",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自東荒洲",
+      "price": 50,
+      "icon": "eco",
+      "origin": "east"
+    },
+    {
+      "id": "ziling_hua",
+      "name": "紫靈花",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自南疆",
+      "price": 500,
+      "icon": "eco",
+      "origin": "south"
+    },
+    {
+      "id": "jiuwei_cao",
+      "name": "九尾草",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自南疆",
+      "price": 500,
+      "icon": "eco",
+      "origin": "south"
+    },
+    {
+      "id": "huo_lingzhi",
+      "name": "火靈芝",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自南疆",
+      "price": 500,
+      "icon": "eco",
+      "origin": "south"
+    },
+    {
+      "id": "longxue_teng",
+      "name": "龍血藤",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自南疆",
+      "price": 500,
+      "icon": "eco",
+      "origin": "south"
+    },
+    {
+      "id": "lingshou_dan",
+      "name": "靈獸蛋",
+      "type": "material",
+      "grade": "一品",
+      "desc": "產自南疆",
+      "price": 500,
+      "icon": "eco",
+      "origin": "south"
+    },
+    {
+      "id": "jingang_sha",
+      "name": "金剛沙",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自西漠",
+      "price": 500,
+      "icon": "eco",
+      "origin": "west"
+    },
+    {
+      "id": "taiyang_jingjin",
+      "name": "太陽精金",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自西漠",
+      "price": 500,
+      "icon": "eco",
+      "origin": "west"
+    },
+    {
+      "id": "lianqi_tuzhi",
+      "name": "煉器圖紙",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自西漠",
+      "price": 500,
+      "icon": "eco",
+      "origin": "west"
+    },
+    {
+      "id": "jiguang_shi",
+      "name": "極光石",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自北冥",
+      "price": 500,
+      "icon": "eco",
+      "origin": "north"
+    },
+    {
+      "id": "hanyu",
+      "name": "萬年寒玉",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自北冥",
+      "price": 500,
+      "icon": "eco",
+      "origin": "north"
+    },
+    {
+      "id": "xuelian",
+      "name": "天山雪蓮",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自北冥",
+      "price": 500,
+      "icon": "eco",
+      "origin": "north"
+    },
+    {
+      "id": "chitong",
+      "name": "赤銅精",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自離火赤州",
+      "price": 500,
+      "icon": "eco",
+      "origin": "fire"
+    },
+    {
+      "id": "yanyang_shi",
+      "name": "炎陽石",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自離火赤州",
+      "price": 500,
+      "icon": "eco",
+      "origin": "fire"
+    },
+    {
+      "id": "dixin_zhenhuo",
+      "name": "地心真火",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自離火赤州",
+      "price": 500,
+      "icon": "eco",
+      "origin": "fire"
+    },
+    {
+      "id": "jiaoren_lei",
+      "name": "鮫人淚",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自滄瀾水澤",
+      "price": 500,
+      "icon": "eco",
+      "origin": "lake"
+    },
+    {
+      "id": "bishui_lianzi",
+      "name": "碧水蓮子",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自滄瀾水澤",
+      "price": 500,
+      "icon": "eco",
+      "origin": "lake"
+    },
+    {
+      "id": "lingmai_quanyan",
+      "name": "靈脈泉眼",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自滄瀾水澤",
+      "price": 500,
+      "icon": "eco",
+      "origin": "lake"
+    },
+    {
+      "id": "yinhun_jing",
+      "name": "陰魂晶",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自九幽裂谷",
+      "price": 500,
+      "icon": "eco",
+      "origin": "nether"
+    },
+    {
+      "id": "bian_hua",
+      "name": "彼岸花",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自九幽裂谷",
+      "price": 500,
+      "icon": "eco",
+      "origin": "nether"
+    },
+    {
+      "id": "wudao_cha",
+      "name": "悟道茶葉",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自崑崙仙山",
+      "price": 500,
+      "icon": "eco",
+      "origin": "kunlun"
+    },
+    {
+      "id": "hundun_shi",
+      "name": "混沌石",
+      "type": "material",
+      "grade": "三品",
+      "desc": "產自崑崙仙山",
+      "price": 500,
+      "icon": "eco",
+      "origin": "kunlun"
+    },
+    {
+      "id": "tongxing_ling",
+      "name": "通行仙令",
+      "type": "material",
+      "grade": "五品",
+      "desc": "中州勢力頒發，可橫渡天塹靈淵進入中天聖洲",
+      "price": 0,
+      "icon": "badge"
+    }
+  ]
+}
