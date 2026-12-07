@@ -69,6 +69,8 @@ data class PlayerState(
     val equipped: String? = "qingfeng_jian",
     val tutorialDone: Boolean = false,
     val createdAt: Long,
+    /** 容貌零件（faces.json）。 */
+    val face: FaceSpec = FaceSpec(),
 ) {
     fun count(itemId: String): Int = inventory[itemId] ?: 0
 

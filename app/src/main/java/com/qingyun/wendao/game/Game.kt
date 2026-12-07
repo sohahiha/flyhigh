@@ -9,4 +9,5 @@ class Game(val config: GameConfig) {
     val heartDemon = HeartDemonTrial(config)
     val combat = Combat(config, realms)
     val dungeons = Dungeons(config, realms, calendar)
+    val faces = Faces(config.faces)
 }

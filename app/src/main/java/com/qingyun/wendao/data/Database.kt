@@ -1,6 +1,8 @@
 package com.qingyun.wendao.data
 
 import android.content.Context
+import androidx.room.AutoMigration
+import androidx.room.ColumnInfo
 import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Entity
@@ -40,6 +42,8 @@ data class PlayerEntity(
     val tutorialDone: Boolean,
     val createdAt: Long,
     val dayIndex: Long,
+    /** 容貌，FaceSpec.encode() 的格式，例如 "M:B03,C01"；舊存檔為空字串。 */
+    @ColumnInfo(defaultValue = "") val face: String = "",
 )
 
 /** 儲物袋。 */
@@ -100,8 +104,9 @@ interface SaveDao {
 
 @Database(
     entities = [PlayerEntity::class, InventoryEntity::class, DungeonEntity::class, FirstClearEntity::class],
-    version = 1,
+    version = 2,
     exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
 )
 abstract class SaveDatabase : RoomDatabase() {
     abstract fun dao(): SaveDao

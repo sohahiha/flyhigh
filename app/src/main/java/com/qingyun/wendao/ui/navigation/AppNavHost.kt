@@ -139,5 +139,9 @@ fun AppNavHost(vm: GameViewModel) {
                 if (!live.render(r.id, nav)) MockScreen(r.id, nav)
             }
         }
+        // 設計稿沒有、只有真資料版本的畫面（例如自訂容貌）
+        for (id in live.routes - DesignRoutes.map { it.id }.toSet()) {
+            composable(id) { live.render(id, nav) }
+        }
     }
 }

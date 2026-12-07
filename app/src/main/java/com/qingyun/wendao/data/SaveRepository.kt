@@ -1,6 +1,7 @@
 package com.qingyun.wendao.data
 
 import com.qingyun.wendao.game.Element
+import com.qingyun.wendao.game.FaceSpec
 import com.qingyun.wendao.game.Origin
 import com.qingyun.wendao.game.PlayerState
 import com.qingyun.wendao.game.SeclusionPlace
@@ -40,6 +41,7 @@ class SaveRepository(private val dao: SaveDao) {
             equipped = p.equipped,
             tutorialDone = p.tutorialDone,
             createdAt = p.createdAt,
+            face = FaceSpec.decode(p.face),
         )
     }
 
@@ -51,6 +53,7 @@ class SaveRepository(private val dao: SaveDao) {
             inSeclusion = s.inSeclusion, autoTuna = s.autoTuna, demonGuard = s.demonGuard, place = s.place.name,
             lastSettle = s.lastSettle, buffUntil = s.buffUntil, bodyLayer = s.bodyLayer, mainSkill = s.mainSkill,
             equipped = s.equipped, tutorialDone = s.tutorialDone, createdAt = s.createdAt, dayIndex = s.dayIndex,
+            face = s.face.encode(),
         )
         val ids = s.dungeonBest.keys + s.dailyRuns.keys
         dao.replaceAll(

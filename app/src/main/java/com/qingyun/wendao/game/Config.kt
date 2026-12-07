@@ -207,6 +207,7 @@ class GameConfig(
     val skills: SkillsConfig,
     val recipes: RecipesConfig,
     val pets: PetsConfig,
+    val faces: FacesConfig,
 ) {
     private val itemMap = items.items.associateBy { it.id }
     private val regionMap = regions.regions.associateBy { it.id }
@@ -230,6 +231,7 @@ class GameConfig(
             skills = json.decodeFromString(read("skills.json")),
             recipes = json.decodeFromString(read("recipes.json")),
             pets = json.decodeFromString(read("pets.json")),
+            faces = json.decodeFromString(read("faces.json")),
         )
     }
 }

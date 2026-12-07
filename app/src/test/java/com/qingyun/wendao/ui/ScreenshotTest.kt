@@ -12,6 +12,7 @@ import com.github.takahirom.roborazzi.captureRoboImage
 import com.qingyun.wendao.game.BattleSkill
 import com.qingyun.wendao.game.Creation
 import com.qingyun.wendao.game.Element
+import com.qingyun.wendao.game.Gender
 import com.qingyun.wendao.game.Origin
 import com.qingyun.wendao.game.PlayerState
 import com.qingyun.wendao.ui.navigation.Nav
@@ -25,6 +26,7 @@ import com.qingyun.wendao.ui.screens.live.BreakthroughScreen
 import com.qingyun.wendao.ui.screens.live.CharacterScreen
 import com.qingyun.wendao.ui.screens.live.CreateScreen
 import com.qingyun.wendao.ui.screens.live.CultivateScreen
+import com.qingyun.wendao.ui.screens.live.FaceScreen
 import com.qingyun.wendao.ui.screens.live.FailScreen
 import com.qingyun.wendao.ui.screens.live.HeartDemonScreen
 import com.qingyun.wendao.ui.screens.live.HomeScreen
@@ -84,7 +86,8 @@ class ScreenshotTest {
     private val now = System.currentTimeMillis()
 
     private fun hero(realm: Int = 1, layer: Int = 3, expRatio: Double = 0.68): PlayerState {
-        val base = Creation.create("李長生", Origin.Wanderer, listOf(Element.Wood, Element.Water), 3, now, 0)
+        val face = com.qingyun.wendao.game.TestSupport.game.faces.random(Gender.Male, kotlin.random.Random(7))
+        val base = Creation.create("李長生", Origin.Wanderer, listOf(Element.Wood, Element.Water), 3, now, 0, face)
             .copy(realm = realm, layer = layer, age = 186.0, heartDemon = 12, inSeclusion = true, stones = 2480)
             .addItems(mapOf("humai_dan" to 1, "wudao_dan" to 2, "zhuji_dan" to 1, "lingcao" to 7, "yao_dan_1" to 2))
         return base
@@ -100,6 +103,12 @@ class ScreenshotTest {
     @Test fun liveScreens() {
         val v = vm()
         shot("01_創角") { CreateScreen(v, nav) }
+        shot("01b_自訂容貌") { FaceScreen(v, nav) }
+        v.setFaceGender(Gender.Female)
+        shot("01c_創角_女") { CreateScreen(v, nav) }
+        shot("01d_自訂容貌_髮型") { FaceScreen(v, nav, startCategory = "M") }
+        v.pickFacePart("M12")
+        shot("01e_自訂容貌_光頭髮色") { FaceScreen(v, nav, startCategory = "N") }
         shot("02_新手引導") { TutorialScreen(v, nav) }
         v.withHero()
         shot("03_洞府") { HomeScreen(v, nav) }

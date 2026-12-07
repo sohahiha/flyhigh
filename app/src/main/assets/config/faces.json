@@ -1,0 +1,262 @@
+{
+  "_note": "容貌零件，對應 國風Q版角色素材/05_臉譜零件/臉譜資料庫.md；縮圖在 assets/face/<code>.webp（由 tools/crop_face_parts.py 從參考圖切出）。kind：one 必選一個／optional 可不選（chance 為隨機時出現的機率）／multi 可多選（每次 chance、最多 max 個）。weight 為隨機權重（預設 10，0 表示只能自訂）；femaleWeight 為女性的權重（省略則同 weight）。maleOnly 只限男性；needsHair 光頭時不可選；bald 為光頭髮型。",
+  "categories": [
+    {
+      "id": "B", "name": "臉型", "kind": "one",
+      "parts": [
+        {"code": "B01", "name": "圓臉", "prompt": "round soft face"},
+        {"code": "B02", "name": "鵝蛋臉", "prompt": "oval face"},
+        {"code": "B03", "name": "瓜子臉", "prompt": "slim V-shaped face"},
+        {"code": "B04", "name": "方臉", "prompt": "square face", "weight": 8, "femaleWeight": 3},
+        {"code": "B05", "name": "長臉", "prompt": "long narrow face", "weight": 6},
+        {"code": "B06", "name": "稜角臉", "prompt": "sharp angular face", "weight": 8, "femaleWeight": 4},
+        {"code": "B07", "name": "削瘦臉", "prompt": "gaunt face", "weight": 3},
+        {"code": "B08", "name": "胖臉", "prompt": "plump face", "weight": 4}
+      ]
+    },
+    {
+      "id": "C", "name": "膚色", "kind": "one",
+      "parts": [
+        {"code": "C01", "name": "肌膚白皙", "prompt": "fair skin"},
+        {"code": "C02", "name": "瓷白肌膚", "prompt": "pale porcelain skin", "weight": 6, "femaleWeight": 10},
+        {"code": "C03", "name": "暖色肌膚", "prompt": "light warm skin tone"},
+        {"code": "C04", "name": "小麥膚色", "prompt": "tanned skin", "weight": 8, "femaleWeight": 5},
+        {"code": "C05", "name": "古銅膚色", "prompt": "deep bronze skin", "weight": 4, "femaleWeight": 2},
+        {"code": "C06", "name": "風霜黝黑", "prompt": "tanned weathered skin", "weight": 2, "femaleWeight": 1},
+        {"code": "C07", "name": "死白膚色", "prompt": "deathly pale skin", "weight": 1},
+        {"code": "C08", "name": "玉色肌膚", "prompt": "luminous jade skin", "weight": 1},
+        {"code": "C09", "name": "病白膚色", "prompt": "sickly pale skin", "weight": 1}
+      ]
+    },
+    {
+      "id": "D", "name": "眉毛", "kind": "one",
+      "parts": [
+        {"code": "D01", "name": "劍眉", "prompt": "sword eyebrows", "weight": 14, "femaleWeight": 4},
+        {"code": "D02", "name": "柳葉眉", "prompt": "willow eyebrows", "weight": 3, "femaleWeight": 14},
+        {"code": "D03", "name": "淡眉", "prompt": "faint eyebrows", "weight": 6, "femaleWeight": 8},
+        {"code": "D04", "name": "粗濃眉", "prompt": "bushy eyebrows", "weight": 8, "femaleWeight": 1},
+        {"code": "D05", "name": "白長垂眉", "prompt": "drooping white eyebrows", "weight": 0},
+        {"code": "D06", "name": "八字垂眉", "prompt": "drooping eyebrows", "weight": 4},
+        {"code": "D07", "name": "斷眉", "prompt": "scarred eyebrow", "weight": 3, "femaleWeight": 1},
+        {"code": "D08", "name": "單挑眉", "prompt": "one raised eyebrow", "weight": 4},
+        {"code": "D09", "name": "短細眉", "prompt": "short thin eyebrows", "weight": 6},
+        {"code": "D10", "name": "白濃眉", "prompt": "bushy white eyebrows", "weight": 0}
+      ]
+    },
+    {
+      "id": "E", "name": "眼型", "kind": "one",
+      "parts": [
+        {"code": "E01", "name": "大杏眼", "prompt": "large almond-shaped eyes"},
+        {"code": "E02", "name": "大圓眼", "prompt": "big round innocent eyes", "weight": 7, "femaleWeight": 10},
+        {"code": "E03", "name": "鳳眼", "prompt": "upturned phoenix eyes"},
+        {"code": "E04", "name": "桃花眼", "prompt": "charming peach-blossom eyes", "weight": 5, "femaleWeight": 10},
+        {"code": "E05", "name": "細長銳眼", "prompt": "sharp narrow eyes", "weight": 9, "femaleWeight": 5},
+        {"code": "E06", "name": "下垂眼", "prompt": "droopy gentle eyes", "weight": 6},
+        {"code": "E07", "name": "半闔眼", "prompt": "gentle half-closed eyes", "weight": 5},
+        {"code": "E08", "name": "瞇瞇眼", "prompt": "squinting eyes", "weight": 3},
+        {"code": "E09", "name": "笑眼", "prompt": "closed smiling eyes", "weight": 3},
+        {"code": "E10", "name": "三白眼", "prompt": "sanpaku eyes", "weight": 3, "femaleWeight": 1},
+        {"code": "E11", "name": "靈動大眼", "prompt": "bright lively eyes", "weight": 7, "femaleWeight": 10},
+        {"code": "E12", "name": "紅眼線", "prompt": "eyes with faint red eyeliner", "weight": 2, "femaleWeight": 6}
+      ]
+    },
+    {
+      "id": "F", "name": "瞳色", "kind": "one",
+      "parts": [
+        {"code": "F01", "name": "墨黑眼瞳", "prompt": "dark black irises", "weight": 30},
+        {"code": "F02", "name": "棕色眼瞳", "prompt": "warm brown irises", "weight": 30},
+        {"code": "F03", "name": "琥珀眼瞳", "prompt": "amber irises", "weight": 8},
+        {"code": "F04", "name": "淡金眼瞳", "prompt": "pale gold irises", "weight": 3},
+        {"code": "F05", "name": "金光眼瞳", "prompt": "glowing gold irises", "weight": 1},
+        {"code": "F06", "name": "血紅眼瞳", "prompt": "glowing crimson irises", "weight": 1},
+        {"code": "F07", "name": "紫色眼瞳", "prompt": "violet irises", "weight": 2},
+        {"code": "F08", "name": "冰藍眼瞳", "prompt": "icy blue irises", "weight": 2},
+        {"code": "F09", "name": "碧綠眼瞳", "prompt": "jade green irises", "weight": 2},
+        {"code": "F10", "name": "銀白眼瞳", "prompt": "silver-white irises", "weight": 1},
+        {"code": "F11", "name": "異色瞳", "prompt": "heterochromia", "weight": 1},
+        {"code": "F12", "name": "重瞳", "prompt": "double pupils", "weight": 1},
+        {"code": "F13", "name": "豎瞳", "prompt": "slit vertical pupils", "weight": 1},
+        {"code": "F14", "name": "無瞳白眼", "prompt": "blank pale eyes", "weight": 1}
+      ]
+    },
+    {
+      "id": "G", "name": "表情", "kind": "one",
+      "parts": [
+        {"code": "G01", "name": "微笑", "prompt": "gentle smile"},
+        {"code": "G02", "name": "咧嘴笑", "prompt": "cheerful carefree grin", "weight": 8},
+        {"code": "G03", "name": "淡然", "prompt": "calm serene expression"},
+        {"code": "G04", "name": "面無表情", "prompt": "cold expressionless face", "weight": 8},
+        {"code": "G05", "name": "得意笑", "prompt": "smug confident smirk", "weight": 6},
+        {"code": "G06", "name": "冷笑", "prompt": "slightly smug or cold smile", "weight": 5},
+        {"code": "G07", "name": "陰笑", "prompt": "sinister grin", "weight": 1},
+        {"code": "G08", "name": "堅毅", "prompt": "determined focused look", "weight": 8},
+        {"code": "G09", "name": "瞇眼笑", "prompt": "squinting knowing smile", "weight": 3},
+        {"code": "G10", "name": "醉笑", "prompt": "tipsy happy smile", "weight": 2},
+        {"code": "G11", "name": "害羞", "prompt": "shy look with a light blush", "weight": 3, "femaleWeight": 7},
+        {"code": "G12", "name": "含淚噘嘴", "prompt": "teary eyes and a small pout", "weight": 1, "femaleWeight": 2},
+        {"code": "G13", "name": "驚訝", "prompt": "surprised wide eyes and an open mouth", "weight": 2},
+        {"code": "G14", "name": "怒目咬牙", "prompt": "furious glare with gritted teeth", "weight": 1},
+        {"code": "G15", "name": "睏倦", "prompt": "tired sleepy look", "weight": 2},
+        {"code": "G16", "name": "癲狂", "prompt": "manic wide grin with crazed eyes", "weight": 1}
+      ]
+    },
+    {
+      "id": "H", "name": "鼻子", "kind": "one",
+      "parts": [
+        {"code": "H01", "name": "點鼻", "prompt": "tiny dot nose", "weight": 8, "femaleWeight": 12},
+        {"code": "H02", "name": "小巧鼻", "prompt": "small delicate nose", "weight": 10, "femaleWeight": 14},
+        {"code": "H03", "name": "高挺鼻", "prompt": "straight high-bridged nose", "weight": 12, "femaleWeight": 6},
+        {"code": "H04", "name": "鷹鉤鼻", "prompt": "hooked nose", "weight": 2, "femaleWeight": 1},
+        {"code": "H05", "name": "塌寬鼻", "prompt": "flat broad nose", "weight": 3, "femaleWeight": 1},
+        {"code": "H06", "name": "酒糟紅鼻", "prompt": "rosy red nose", "weight": 1},
+        {"code": "H07", "name": "獸鼻", "prompt": "small black animal nose", "weight": 1}
+      ]
+    },
+    {
+      "id": "I", "name": "嘴唇", "kind": "one",
+      "parts": [
+        {"code": "I01", "name": "小嘴", "prompt": "small mouth"},
+        {"code": "I02", "name": "薄唇", "prompt": "thin lips", "weight": 12, "femaleWeight": 6},
+        {"code": "I03", "name": "櫻桃小嘴", "prompt": "small cherry-red lips", "weight": 1, "femaleWeight": 12},
+        {"code": "I04", "name": "厚唇", "prompt": "full lips", "weight": 4, "femaleWeight": 6},
+        {"code": "I05", "name": "露單虎牙", "prompt": "small fang showing", "weight": 3},
+        {"code": "I06", "name": "尖牙", "prompt": "small sharp fangs", "weight": 1},
+        {"code": "I08", "name": "缺門牙", "prompt": "missing front tooth", "weight": 1, "femaleWeight": 0},
+        {"code": "I09", "name": "叼草", "prompt": "blade of grass between lips", "weight": 2, "femaleWeight": 1}
+      ]
+    },
+    {
+      "id": "J", "name": "鬍子", "kind": "one",
+      "parts": [
+        {"code": "J01", "name": "無鬚", "prompt": "clean-shaven", "weight": 40},
+        {"code": "J02", "name": "鬍渣", "prompt": "light stubble", "weight": 6, "maleOnly": true},
+        {"code": "J03", "name": "八字鬍", "prompt": "thin curled mustache", "weight": 2, "maleOnly": true},
+        {"code": "J04", "name": "山羊鬍", "prompt": "small goatee", "weight": 2, "maleOnly": true},
+        {"code": "J06", "name": "三綹長鬚", "prompt": "three-strand long black beard", "weight": 1, "maleOnly": true},
+        {"code": "J07", "name": "長白鬚", "prompt": "long flowing white beard", "weight": 0, "maleOnly": true},
+        {"code": "J08", "name": "灰白亂鬚", "prompt": "long scraggly gray-white beard", "weight": 0, "maleOnly": true},
+        {"code": "J09", "name": "絡腮鬍", "prompt": "thick full beard", "weight": 1, "maleOnly": true}
+      ]
+    },
+    {
+      "id": "M", "name": "髮型", "kind": "one",
+      "parts": [
+        {"code": "M01", "name": "高髮髻", "prompt": "long [color] hair in a high bun"},
+        {"code": "M02", "name": "半披髮", "prompt": "long [color] hair half-up and half-down"},
+        {"code": "M03", "name": "半散髮", "prompt": "long [color] hair partly loose", "weight": 8},
+        {"code": "M04", "name": "直長髮", "prompt": "long straight flowing [color] hair", "weight": 5, "femaleWeight": 10},
+        {"code": "M05", "name": "飄逸長髮", "prompt": "long flowing [color] hair with a few strands floating gently", "weight": 4, "femaleWeight": 8},
+        {"code": "M06", "name": "高馬尾", "prompt": "[color] hair in a high ponytail"},
+        {"code": "M07", "name": "雙丸子頭", "prompt": "[color] hair in two side buns", "weight": 0, "femaleWeight": 8},
+        {"code": "M08", "name": "雙麻花辮", "prompt": "[color] hair in twin braids", "weight": 0, "femaleWeight": 8},
+        {"code": "M09", "name": "短髮", "prompt": "short neat [color] hair", "weight": 10, "femaleWeight": 2},
+        {"code": "M10", "name": "散亂髮", "prompt": "messy slightly tangled [color] hair tied loosely", "weight": 6, "femaleWeight": 3},
+        {"code": "M11", "name": "亂髮髻", "prompt": "messy [color] hair tied in a loose topknot", "weight": 4, "femaleWeight": 2},
+        {"code": "M12", "name": "光頭", "prompt": "shaved head", "weight": 2, "femaleWeight": 0, "bald": true},
+        {"code": "M13", "name": "戒疤光頭", "prompt": "shaved head with six ordination dots", "weight": 1, "femaleWeight": 0, "bald": true},
+        {"code": "M14", "name": "長鬢髮", "prompt": "[color] hair with long side locks framing the face", "weight": 8},
+        {"code": "M15", "name": "齊瀏海", "prompt": "[color] hair with straight bangs", "weight": 2, "femaleWeight": 8}
+      ]
+    },
+    {
+      "id": "N", "name": "髮色", "kind": "one",
+      "parts": [
+        {"code": "N01", "name": "黑髮", "prompt": "black", "weight": 40, "needsHair": true},
+        {"code": "N02", "name": "藍黑髮", "prompt": "blue-black", "weight": 10, "needsHair": true},
+        {"code": "N03", "name": "深棕髮", "prompt": "dark brown", "weight": 8, "needsHair": true},
+        {"code": "N04", "name": "銀白髮", "prompt": "silver-white", "weight": 2, "needsHair": true},
+        {"code": "N05", "name": "灰白髮", "prompt": "gray-white", "weight": 0, "needsHair": true},
+        {"code": "N06", "name": "雪白髮", "prompt": "snow-white", "weight": 1, "needsHair": true},
+        {"code": "N07", "name": "赤紅髮", "prompt": "crimson red", "weight": 2, "needsHair": true},
+        {"code": "N08", "name": "深紫髮", "prompt": "dark purple", "weight": 2, "needsHair": true},
+        {"code": "N09", "name": "金髮", "prompt": "golden", "weight": 1, "needsHair": true},
+        {"code": "N10", "name": "黑髮白梢", "prompt": "black fading to white at the tips", "weight": 2, "needsHair": true},
+        {"code": "N11", "name": "黑髮一縷白", "prompt": "black with a single white streak", "weight": 3, "needsHair": true}
+      ]
+    },
+    {
+      "id": "O", "name": "髮飾", "kind": "optional", "chance": 0.5,
+      "parts": [
+        {"code": "O01", "name": "髮簪", "prompt": "a hairpin", "needsHair": true},
+        {"code": "O02", "name": "木簪", "prompt": "a simple wooden hairpin", "needsHair": true},
+        {"code": "O03", "name": "暗紅髮飾", "prompt": "a dark red hair ornament", "weight": 4, "needsHair": true},
+        {"code": "O04", "name": "金玉蓮花冠", "prompt": "a delicate gold and jade lotus crown", "weight": 1, "needsHair": true},
+        {"code": "O05", "name": "道冠", "prompt": "a small Taoist crown", "weight": 3, "femaleWeight": 1, "needsHair": true},
+        {"code": "O06", "name": "金步搖", "prompt": "a dangling gold hair ornament", "weight": 0, "femaleWeight": 6, "needsHair": true},
+        {"code": "O07", "name": "長絲髮帶", "prompt": "a long silk hair ribbon", "weight": 3, "femaleWeight": 8, "needsHair": true},
+        {"code": "O08", "name": "耳邊簪花", "prompt": "a flower tucked behind one ear", "weight": 1, "femaleWeight": 6, "needsHair": true},
+        {"code": "O09", "name": "破布條", "prompt": "a frayed cloth strip", "weight": 3, "needsHair": true},
+        {"code": "O10", "name": "布抹額", "prompt": "a cloth headband across the forehead", "weight": 5, "needsHair": true},
+        {"code": "O11", "name": "斗笠", "prompt": "a bamboo hat", "weight": 3},
+        {"code": "O12", "name": "帷帽", "prompt": "a bamboo hat with a sheer veil", "weight": 1, "femaleWeight": 3},
+        {"code": "O13", "name": "銀頭飾", "prompt": "a silver headdress with small dangling ornaments", "weight": 0, "femaleWeight": 3, "needsHair": true},
+        {"code": "O14", "name": "小彎角", "prompt": "small curved horns", "weight": 1}
+      ]
+    },
+    {
+      "id": "K", "name": "額間印記", "kind": "optional", "chance": 0.2,
+      "parts": [
+        {"code": "K01", "name": "朱砂痣", "prompt": "a red dot on the forehead"},
+        {"code": "K02", "name": "梅花印", "prompt": "a plum blossom mark on the forehead", "weight": 3, "femaleWeight": 8},
+        {"code": "K03", "name": "金光印", "prompt": "a glowing gold mark on the forehead", "weight": 3},
+        {"code": "K04", "name": "魔紋", "prompt": "a red demonic mark on the forehead", "weight": 2},
+        {"code": "K05", "name": "蓮花印", "prompt": "a lotus mark on the forehead", "weight": 4},
+        {"code": "K06", "name": "火焰印", "prompt": "a flame mark on the forehead", "weight": 3},
+        {"code": "K07", "name": "新月印", "prompt": "a crescent moon mark on the forehead", "weight": 4},
+        {"code": "K08", "name": "天眼", "prompt": "a third eye on the forehead", "weight": 1}
+      ]
+    },
+    {
+      "id": "L", "name": "臉部特徵", "kind": "multi", "chance": 0.35, "max": 2,
+      "parts": [
+        {"code": "L01", "name": "淚痣", "prompt": "a beauty mark under one eye", "weight": 4, "femaleWeight": 10},
+        {"code": "L02", "name": "淡腮紅", "prompt": "soft blush on the cheeks", "weight": 3, "femaleWeight": 10},
+        {"code": "L03", "name": "紅潤雙頰", "prompt": "rosy red cheeks", "weight": 5},
+        {"code": "L04", "name": "臉上髒汙", "prompt": "a smudge of dirt on the cheek", "weight": 5},
+        {"code": "L05", "name": "頰上刀疤", "prompt": "a scar across the cheek", "weight": 3, "femaleWeight": 1},
+        {"code": "L06", "name": "眼上刀疤", "prompt": "a scar running over one eye", "weight": 2, "femaleWeight": 1},
+        {"code": "L07", "name": "雀斑", "prompt": "light freckles across the nose", "weight": 6},
+        {"code": "L08", "name": "皺紋", "prompt": "wrinkles around the eyes and forehead", "weight": 0},
+        {"code": "L09", "name": "黑眼圈", "prompt": "dark circles under the eyes", "weight": 3},
+        {"code": "L10", "name": "獸紋", "prompt": "faint stripe markings on the cheeks", "weight": 1},
+        {"code": "L11", "name": "頰生鱗片", "prompt": "shimmering scales on the cheekbones", "weight": 1},
+        {"code": "L12", "name": "發光裂紋", "prompt": "faint glowing cracks on the skin", "weight": 1},
+        {"code": "L13", "name": "墨紋刺青", "prompt": "tribal ink tattoos on the cheeks", "weight": 1}
+      ]
+    },
+    {
+      "id": "P", "name": "耳朵", "kind": "optional", "chance": 0.15,
+      "parts": [
+        {"code": "P01", "name": "微尖耳", "prompt": "slightly pointed ears"},
+        {"code": "P02", "name": "狐耳", "prompt": "fluffy fox ears on top of the head", "weight": 2},
+        {"code": "P03", "name": "鰭耳", "prompt": "fin-like ears", "weight": 2},
+        {"code": "P04", "name": "大耳垂", "prompt": "long earlobes", "weight": 3},
+        {"code": "P05", "name": "翡翠耳墜", "prompt": "jade drop earrings", "weight": 1, "femaleWeight": 8},
+        {"code": "P06", "name": "單邊金耳環", "prompt": "a single gold hoop earring", "weight": 4}
+      ]
+    },
+    {
+      "id": "Q", "name": "面具遮面", "kind": "optional", "chance": 0.08,
+      "parts": [
+        {"code": "Q01", "name": "面紗", "prompt": "a thin veil covering the lower face", "weight": 2, "femaleWeight": 8},
+        {"code": "Q02", "name": "半臉面具", "prompt": "a half mask", "weight": 5},
+        {"code": "Q03", "name": "側戴狐面", "prompt": "a fox mask pushed to the side of the head", "weight": 6},
+        {"code": "Q04", "name": "眼罩", "prompt": "an eyepatch over one eye", "weight": 3, "femaleWeight": 1},
+        {"code": "Q05", "name": "蒙眼布", "prompt": "a cloth blindfold over the eyes", "weight": 2}
+      ]
+    },
+    {
+      "id": "R", "name": "氣息特效", "kind": "optional", "chance": 0.1,
+      "parts": [
+        {"code": "R01", "name": "金色光環", "prompt": "a faint golden halo behind the head", "weight": 4},
+        {"code": "R02", "name": "血色魔氣", "prompt": "dark red aura around the head", "weight": 4},
+        {"code": "R03", "name": "雙目微光", "prompt": "eyes glowing faintly"},
+        {"code": "R04", "name": "靈光點點", "prompt": "soft sparkles floating around"},
+        {"code": "R05", "name": "幽藍鬼火", "prompt": "small blue will-o'-wisps floating nearby", "weight": 6},
+        {"code": "R06", "name": "霜晶寒氣", "prompt": "frost and ice crystals around the head", "weight": 6},
+        {"code": "R07", "name": "雷光電弧", "prompt": "small lightning sparks", "weight": 6},
+        {"code": "R08", "name": "落花飄瓣", "prompt": "a few drifting petals", "femaleWeight": 14}
+      ]
+    }
+  ]
+}

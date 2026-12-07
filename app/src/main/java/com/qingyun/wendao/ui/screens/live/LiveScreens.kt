@@ -13,7 +13,7 @@ import com.qingyun.wendao.ui.navigation.Nav
 class LiveScreens(private val vm: GameViewModel) {
     val routes = setOf(
         "create", "tutorial", "home", "cultivate", "breakthrough", "result", "fail", "heartDemon",
-        "realm", "battle", "battleResult", "character", "bag",
+        "realm", "battle", "battleResult", "character", "bag", "face",
     )
 
     @Composable
@@ -32,6 +32,7 @@ class LiveScreens(private val vm: GameViewModel) {
             "battleResult" -> BattleResultScreen(vm, nav)
             "character" -> CharacterScreen(vm, nav)
             "bag" -> BagScreen(vm, nav)
+            "face" -> FaceScreen(vm, nav)
             else -> return false
         }
         return true

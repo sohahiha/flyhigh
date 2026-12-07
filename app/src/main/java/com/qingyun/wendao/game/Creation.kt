@@ -35,6 +35,7 @@ object Creation {
         comprehension: Int,
         now: Long,
         dayIndex: Long,
+        face: FaceSpec = FaceSpec(),
     ): PlayerState {
         val base = mapOf("huiling_dan" to 3, "humai_dan" to 1, "huo_fu" to 2, "qingfeng_jian" to 1, "qingxin_dan" to 1)
         val (stones, extra, comp, luck) = when (origin) {
@@ -52,6 +53,7 @@ object Creation {
             lastSettle = now,
             createdAt = now,
             dayIndex = dayIndex,
+            face = face,
         ).addItems(base).addItems(extra)
     }
 

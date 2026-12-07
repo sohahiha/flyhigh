@@ -15,6 +15,8 @@ import com.qingyun.wendao.game.Creation
 import com.qingyun.wendao.game.Cultivation
 import com.qingyun.wendao.game.Dungeons
 import com.qingyun.wendao.game.Element
+import com.qingyun.wendao.game.FaceSpec
+import com.qingyun.wendao.game.Gender
 import com.qingyun.wendao.game.HeartDemonTrial
 import com.qingyun.wendao.game.Origin
 import com.qingyun.wendao.game.PlayerState
@@ -83,8 +85,11 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
         val roots: List<Element>,
         val comprehension: Int,
         val rollsLeft: Int,
+        val face: FaceSpec,
         val name: String = "",
         val origin: Origin = Origin.Wanderer,
+        /** 玩家動過自訂容貌後，切換性別只套規則、不重擲整張臉。 */
+        val faceEdited: Boolean = false,
     )
 
     private val _draft = MutableStateFlow(newDraft())
@@ -96,6 +101,12 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     init {
         viewModelScope.launch {
             _player.value = withContext(Dispatchers.IO) { save.load() }
+            // 1.0.0 的舊存檔沒有容貌：依建立時間固定擲一張臉
+            _player.value?.takeIf { it.face.parts.isEmpty() }?.let {
+                val p = it.copy(face = game.faces.random(Gender.Male, Random(it.createdAt)))
+                _player.value = p
+                persist(p)
+            }
             _loaded.value = true
             if (foreground) settleOffline()
         }
@@ -181,7 +192,10 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
 
     // ---- 創角 ----------------------------------------------------------------
 
-    private fun newDraft() = Draft(Creation.rollRoots(rng), Creation.rollComprehension(rng), Creation.MAX_ROLLS - 1)
+    private fun newDraft() = Draft(
+        Creation.rollRoots(rng), Creation.rollComprehension(rng), Creation.MAX_ROLLS - 1,
+        face = game.faces.random(Gender.Male, rng),
+    )
 
     fun reroll() {
         val d = _draft.value
@@ -192,11 +206,39 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     fun setDraftName(n: String) { _draft.value = _draft.value.copy(name = n.take(6)) }
     fun setDraftOrigin(o: Origin) { _draft.value = _draft.value.copy(origin = o) }
 
+    // 容貌：隨機不限次數（純外觀，不影響數值）
+    fun randomFace() {
+        val d = _draft.value
+        _draft.value = d.copy(face = game.faces.random(d.face.gender, rng), faceEdited = false)
+    }
+
+    fun setFaceGender(g: Gender) {
+        val d = _draft.value
+        if (g == d.face.gender) return
+        val face = if (d.faceEdited) game.faces.setGender(d.face, g) else game.faces.random(g, rng)
+        _draft.value = d.copy(face = face)
+    }
+
+    fun pickFacePart(code: String) = editFace { game.faces.select(it, code) }
+
+    fun clearFaceCategory(catId: String) = editFace { f ->
+        game.faces.categories.firstOrNull { it.id == catId }?.let { game.faces.clear(f, it) } ?: f
+    }
+
+    fun rerollFaceCategory(catId: String) = editFace { f ->
+        game.faces.categories.firstOrNull { it.id == catId }?.let { game.faces.rerollCategory(f, it, rng) } ?: f
+    }
+
+    private fun editFace(f: (FaceSpec) -> FaceSpec) {
+        val d = _draft.value
+        _draft.value = d.copy(face = f(d.face), faceEdited = true)
+    }
+
     fun create() {
         val d = _draft.value
         if (!Creation.validName(d.name)) return
         val now = System.currentTimeMillis()
-        val p = Creation.create(d.name, d.origin, d.roots, d.comprehension, now, game.calendar.dayIndex(now))
+        val p = Creation.create(d.name, d.origin, d.roots, d.comprehension, now, game.calendar.dayIndex(now), d.face)
         _player.value = p
         _outcome.value = null
         _battle.value = null

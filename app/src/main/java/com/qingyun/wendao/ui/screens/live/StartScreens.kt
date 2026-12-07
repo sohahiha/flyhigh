@@ -53,6 +53,7 @@ fun CreateScreen(vm: GameViewModel, nav: Nav) {
             "資質：${SpiritRoot.quality(d.roots)} · 修煉速度 ${Cultivation.pct(SpiritRoot.bonus(d.roots))}" +
                 " · 悟性 ${ComprehensionLabels[d.comprehension]}",
         )
+        FaceSection(vm, nav)
         DTextField(
             "道號", d.name, vm::setDraftName, "person", "2～6 個字",
             isError = d.name.isNotEmpty() && !Creation.validName(d.name),

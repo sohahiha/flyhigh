@@ -47,6 +47,7 @@ fun CharacterScreen(vm: GameViewModel, nav: Nav) {
             for (e in Element.entries) DChip(e.label, checked = e in p.roots)
         }
         DText(vm.rootDesc(p))
+        FaceStrip(g.faces, p.face)
         Column {
             val weapon = p.equipped?.let { g.config.itemOrNull(it) }
             DListItem("氣血", "${fmt(f.maxHp)}（基礎 ${fmt(base.maxHp)}）", "favorite")
@@ -62,6 +63,7 @@ fun CharacterScreen(vm: GameViewModel, nav: Nav) {
             DListItem("體修", "${g.realms.bodyLabel(p.bodyLayer)} · 氣血 +${5 * ((p.bodyLayer - 1) / 3 + 1)}%", "fitness_center")
             DListItem("宗門", "青雲劍派 · 東荒洲", "temple_buddhist")
             DListItem("靈根", "${SpiritRoot.label(p.roots)}（${SpiritRoot.quality(p.roots)}）", "spa")
+            DListItem("容貌", "${p.face.gender.label} · ${g.faces.describe(p.face)}", "face")
         }
     }
 }
